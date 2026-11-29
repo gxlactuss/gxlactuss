@@ -75,7 +75,7 @@ def build(s, c, fonts):
     # Three stat tiles.
     tw, th = (W - 16) / 3, 72
     tiles = [(n(s["rating"]), f'{s["badge"]} rating' if s["badge"] else "rating"),
-             (f'#{n(s["rank"])}', f'of {n(s["participants"])}'),
+             (n(sum(s["solved"])), "problems solved"),
              (f'Top {s["top"]}%', "worldwide")]
     for i, (value, label) in enumerate(tiles):
         x = P + i * (tw + 8)

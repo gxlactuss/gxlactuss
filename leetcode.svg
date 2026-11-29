@@ -20,8 +20,8 @@
 <text x="38.0" y="62" class="display v" >2,022</text>
 <text x="38.0" y="82" class="mono s11 faint" >Knight rating</text>
 <rect x="226.66666666666666" y="24" width="194.66666666666666" height="72" rx="12" class="card"/>
-<text x="240.66666666666666" y="62" class="display v" >#20,285</text>
-<text x="240.66666666666666" y="82" class="mono s11 faint" >of 894,294</text>
+<text x="240.66666666666666" y="62" class="display v" >451</text>
+<text x="240.66666666666666" y="82" class="mono s11 faint" >problems solved</text>
 <rect x="429.3333333333333" y="24" width="194.66666666666666" height="72" rx="12" class="card"/>
 <text x="443.3333333333333" y="62" class="display v" >Top 2.36%</text>
 <text x="443.3333333333333" y="82" class="mono s11 faint" >worldwide</text>
