@@ -9,22 +9,13 @@
 
 ---
 
-### Open source
-
-| Project | Merged PRs | What I worked on |
-| --- | --- | --- |
-| [OneBusAway for iOS](https://github.com/OneBusAway/onebusaway-ios) | [45](https://github.com/OneBusAway/onebusaway-ios/pulls?q=is%3Apr+author%3Agxlactuss+is%3Amerged) | Offline timetables on the widget and Apple Watch, a Control Center control for bookmarked stops, Live Activity accessibility, alarm and networking fixes |
-| [Firefox for iOS](https://github.com/mozilla-mobile/firefox-ios) | [4](https://github.com/mozilla-mobile/firefox-ios/pulls?q=is%3Apr+author%3Agxlactuss+is%3Amerged) | Cmd+Shift+R to reload without cache, mailto and call links that open in a new tab, opening configuration profiles in Safari, iOS 27 theme manager fixes |
-| [Search](https://github.com/driceroland/Search) | [4](https://github.com/driceroland/Search/pulls?q=is%3Apr+author%3Agxlactuss+is%3Aclosed) | WebKit browser for macOS. Liquid Glass tab tracking, tab widths while closing tabs, YouTube links that got saved as downloads, floating video size |
-
 ### LeetCode
 
-Knight badge, 2022 contest rating, top 2.36% globally across 16 rated contests.
+<a href="https://leetcode.com/u/gxlactus/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="leetcode-dark.svg">
+    <img src="leetcode-light.svg" width="600" alt="LeetCode: Knight, 2022 rating, top 2.36% worldwide, 451 problems solved">
+  </picture>
+</a>
 
 Solutions: [gxlactuss/Leetcode](https://github.com/gxlactuss/Leetcode)
-
-<p>
-  <a href="https://leetcode.com/u/gxlactus/">
-    <img src="https://leetcard.jacoblin.cool/gxlactus?theme=dark&font=Inter&ext=contest&border=0" alt="LeetCode stats">
-  </a>
-</p>
