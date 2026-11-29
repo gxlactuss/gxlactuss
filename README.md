@@ -14,8 +14,8 @@
 <p>
   <a href="https://github.com/OneBusAway/onebusaway-ios"><img src="https://github.com/OneBusAway.png?size=120" width="56" height="56" alt="OneBusAway" title="OneBusAway"></a>
   <a href="https://github.com/driceroland/Search"><img src="search-logo.svg" width="56" height="56" alt="Search" title="Search"></a>
-  <a href="https://github.com/mozilla-mobile/firefox-ios"><img src="https://github.com/mozilla.png?size=120" width="56" height="56" alt="Mozilla" title="Mozilla"></a>
-  <a href="https://github.com/wikimedia/wikipedia-ios"><img src="https://github.com/wikimedia.png?size=120" width="56" height="56" alt="Wikimedia" title="Wikimedia"></a>
+  <a href="https://github.com/mozilla-mobile/firefox-ios"><img src="firefox-logo.png" width="56" height="56" alt="Firefox" title="Firefox"></a>
+  <a href="https://github.com/wikimedia/wikipedia-ios"><img src="wikipedia-logo.png" width="56" height="56" alt="Wikipedia" title="Wikipedia"></a>
 </p>
 
 ### LeetCode
