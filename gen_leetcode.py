@@ -1,4 +1,4 @@
-"""Draw the LeetCode section of mohitsamant.me as light and dark SVGs for the profile README."""
+"""Draw the LeetCode section of mohitsamant.me as an SVG for the profile README."""
 
 import base64
 import json
@@ -13,12 +13,9 @@ USER = "gxlactus"
 SOLUTIONS = "gxlactuss/Leetcode"
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36"
 
-THEMES = {
-    "light": dict(bg="#f5f2ea", surface="#faf8f3", surface2="#ede8dd", line="#e2dccf", ink="#1c1a16",
-                  ink2="#33302a", faint="#7a7368", accent="#b3581f", live="#2f8a55", hard="#cf222e"),
-    "dark": dict(bg="#0d0c0b", surface="#151412", surface2="#1c1a17", line="#2a2724", ink="#ece7dc",
-                 ink2="#d3cdc1", faint="#857e73", accent="#f0a868", live="#62c38a", hard="#f85149"),
-}
+# The site's dark theme, on GitHub's dark page background so the card blends in.
+THEME = dict(bg="#0d1117", surface="#151412", surface2="#1c1a17", line="#2a2724", ink="#ece7dc",
+             ink2="#d3cdc1", faint="#857e73", accent="#f0a868", live="#62c38a", hard="#f85149")
 
 QUERY = """query ($username: String!) {
   userContestRanking(username: $username) {
@@ -188,9 +185,8 @@ def main():
         "0123456789,#%.→/·-+ abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ")))
     fonts = dict(display=font("Instrument Serif", chars), sans=font("Geist:wght@100..900", chars),
                  mono=font("Geist Mono", chars))
-    for name, c in THEMES.items():
-        with open(f"leetcode-{name}.svg", "w") as f:
-            f.write(build(s, c, fonts))
+    with open("leetcode.svg", "w") as f:
+        f.write(build(s, THEME, fonts))
 
 
 if __name__ == "__main__":

@@ -9,13 +9,19 @@
 
 ---
 
+### Orgs I contribute to
+
+<p>
+  <a href="https://github.com/OneBusAway/onebusaway-ios"><img src="https://github.com/OneBusAway.png?size=120" width="56" height="56" alt="OneBusAway" title="OneBusAway"></a>
+  <a href="https://github.com/driceroland/Search"><img src="search-logo.svg" width="56" height="56" alt="Search" title="Search"></a>
+  <a href="https://github.com/mozilla-mobile/firefox-ios"><img src="https://github.com/mozilla.png?size=120" width="56" height="56" alt="Mozilla" title="Mozilla"></a>
+  <a href="https://github.com/wikimedia/wikipedia-ios"><img src="https://github.com/wikimedia.png?size=120" width="56" height="56" alt="Wikimedia" title="Wikimedia"></a>
+</p>
+
 ### LeetCode
 
 <a href="https://leetcode.com/u/gxlactus/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="leetcode-dark.svg">
-    <img src="leetcode-light.svg" width="600" alt="LeetCode: Knight, 2022 rating, top 2.36% worldwide, 451 problems solved">
-  </picture>
+  <img src="leetcode.svg" width="600" alt="LeetCode: Knight, 2022 rating, top 2.36% worldwide, 451 problems solved">
 </a>
 
 Solutions: [gxlactuss/Leetcode](https://github.com/gxlactuss/Leetcode)
